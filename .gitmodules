@@ -7,6 +7,7 @@
 [submodule "rapidjson"]
 	path = rapidjson
 	url = ../../Tencent/rapidjson
+	branch = master
 [submodule "jwt-cpp"]
 	path = jwt-cpp
 	url = ../../cpp-port/jwt-cpp
@@ -14,4 +15,8 @@
 [submodule "picojson"]
 	path = picojson
 	url = ../../cpp-port/picojson
+	branch = main
+[submodule "debug"]
+	path = debug
+	url = ../../cpp-port/debug
 	branch = main
