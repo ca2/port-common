@@ -20,3 +20,11 @@
 	path = debug
 	url = ../../cpp-port/debug
 	branch = main
+[submodule "cefclient"]
+	path = cefclient
+	url = git@github.com:cpp-port/cefclient
+	branch = main
+[submodule "openssl"]
+	path = openssl
+	url = git@github.com:cpp-port/openssl
+	branch = main
